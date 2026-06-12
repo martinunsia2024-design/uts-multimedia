@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS Sistem Multimedia - Martin</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 20px;
+            margin: 0;
+        }
+        .card {
+            background: #ffffff;
+            max-width: 400px;
+            width: 100%;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 22px;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        .meta-info {
+            font-size: 14px;
+            color: #86868b;
+            margin-bottom: 20px;
+        }
+        .video-container {
+            width: 100%;
+            max-width: 320px;
+            margin: 0 auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            background-color: #000;
+        }
+        iframe {
+            width: 100%;
+            height: 568px; /* Proporsi ideal untuk video portrait 9:16 */
+            border: none;
+            display: block;
+        }
+        .btn-link {
+            display: block;
+            margin-top: 25px;
+            padding: 12px;
+            background-color: #0071e3;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 500;
+            font-size: 15px;
+            transition: background-color 0.2s ease;
+        }
+        .btn-link:hover {
+            background-color: #0077ed;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: #86868b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Proyek UTS Sistem Multimedia</h1>
+    <div class="meta-info">
+        <p><strong>Nama:</strong> Martin Matua Siregar</p>
+        <p>Program Studi Informatika PJJ S1</p>
+    </div>
+    
+    <div class="video-container">
+        <iframe src="https://drive.google.com/file/d/1hNWZnTbWLLtpK5fnPB-PzRefxz2oBpwe/preview" allow="autoplay"></iframe>
+    </div>
+    
+    <a href="laporan.pdf" class="btn-link" target="_blank">Buka Laporan Analisis Teknis (PDF)</a>
+</div>
+
+<footer>
+    <p>Universitas Siber Asia &copy; 2026</p>
+</footer>
+
+</body>
+</html>
